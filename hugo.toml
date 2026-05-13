@@ -1,0 +1,112 @@
+baseURL = 'https://hongzhenghu.github.io'
+locale = 'en'
+defaultContentLanguage = 'en'
+defaultContentLanguageInSubdir = true
+title = "Hongzheng Hu's Space"
+theme = 'anatole'
+enableEmoji = true
+enableRobotsTXT = true
+summarylength = 10
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+
+[params]
+  author = 'Hongzheng Hu'
+  description = 'Personal space for sharing thoughts and experiences.'
+  profilePicture = 'images/profile.jpg'
+  mainSections = ['post']
+  readMore = true
+  reversepagetitle = true
+
+[[params.socialIcons]]
+  icon = 'fa-brands fa-github'
+  title = 'GitHub'
+  url = 'https://github.com/hongzhenghu'
+
+[[params.socialIcons]]
+  icon = 'fa-brands fa-linkedin'
+  title = 'LinkedIn'
+  url = 'https://www.linkedin.com/in/hongzhenghu'
+
+[languages.en]
+  title = "Hongzheng Hu's Space"
+  weight = 1
+  label = 'EN'
+  contentDir = 'content/en'
+
+[languages.en.params]
+  description = 'Personal space for sharing thoughts and experiences.'
+
+[languages.zh-cn]
+  title = "Hongzheng Hu's Space"
+  weight = 2
+  label = '中文'
+  contentDir = 'content/zh-cn'
+
+[languages.zh-cn.params]
+  description = '分享思考与经验的个人空间。'
+
+[[languages.en.menu.main]]
+  name = 'Home'
+  weight = 1
+  identifier = 'home'
+  url = '/en/'
+
+[[languages.en.menu.main]]
+  name = 'Posts'
+  weight = 2
+  identifier = 'posts'
+  url = '/en/post/'
+
+[[languages.en.menu.main]]
+  name = 'Resume'
+  weight = 3
+  identifier = 'resume'
+  url = '/resume.pdf'
+
+[[languages.en.menu.main]]
+  name = 'About'
+  weight = 4
+  identifier = 'about'
+  url = '/en/about/'
+
+[[languages.zh-cn.menu.main]]
+  name = '首页'
+  weight = 1
+  identifier = 'home'
+  url = '/zh-cn/'
+
+[[languages.zh-cn.menu.main]]
+  name = '文章'
+  weight = 2
+  identifier = 'posts'
+  url = '/zh-cn/post/'
+
+[[languages.zh-cn.menu.main]]
+  name = '简历'
+  weight = 3
+  identifier = 'resume'
+  url = '/resume.pdf'
+
+[[languages.zh-cn.menu.main]]
+  name = '关于'
+  weight = 4
+  identifier = 'about'
+  url = '/zh-cn/about/'
+
+# Giscus comment system — uncomment and fill in after GitHub repo is set up
+# See https://giscus.app to generate repoID and categoryID.
+# [params.giscus]
+#   repo = 'hongzhenghu/hongzhenghu.github.io'
+#   repoID = ''
+#   category = 'Announcements'
+#   categoryID = ''
+#   mapping = 'pathname'
+#   reactionsEnabled = '1'
+#   emitMetadata = '0'
+#   inputPosition = 'bottom'
+#   lang = 'en'
+#   loading = 'lazy'
