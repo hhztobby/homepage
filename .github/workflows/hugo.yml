@@ -33,6 +33,11 @@ jobs:
           hugo-version: "latest"
           extended: true
 
+      - name: Install Dart Sass
+        run: |
+          curl -L https://github.com/sass/dart-sass/releases/download/1.83.4/dart-sass-1.83.4-linux-x64.tar.gz | tar xz
+          echo "$PWD/dart-sass" >> $GITHUB_PATH
+
       - name: Build with Hugo
         run: |
           hugo --gc --minify
