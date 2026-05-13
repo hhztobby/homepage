@@ -97,16 +97,16 @@ summarylength = 10
   identifier = 'about'
   url = '/zh-cn/about/'
 
-# Giscus comment system — uncomment and fill in after GitHub repo is set up
-# See https://giscus.app to generate repoID and categoryID.
-# [params.giscus]
-#   repo = 'hhztobby/homepage'
-#   repoID = ''
-#   category = 'Announcements'
-#   categoryID = ''
-#   mapping = 'pathname'
-#   reactionsEnabled = '1'
-#   emitMetadata = '0'
-#   inputPosition = 'bottom'
-#   lang = 'en'
-#   loading = 'lazy'
+# Giscus comment system
+# Before this works, install the Giscus app: https://github.com/apps/giscus
+[params.giscus]
+  repo = 'hhztobby/homepage'
+  repoID = 'R_kgDOSclqTQ'
+  category = 'Announcements'
+  categoryID = 'DIC_kwDOSclqTc4C8-UC'
+  mapping = 'pathname'
+  reactionsEnabled = '1'
+  emitMetadata = '0'
+  inputPosition = 'bottom'
+  lang = 'en'
+  loading = 'lazy'
