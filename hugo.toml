@@ -1,4 +1,4 @@
-baseURL = 'https://hongzhenghu.github.io'
+baseURL = 'https://hhztobby.github.io/homepage/'
 locale = 'en'
 defaultContentLanguage = 'en'
 defaultContentLanguageInSubdir = true
@@ -24,7 +24,7 @@ summarylength = 10
 [[params.socialIcons]]
   icon = 'fa-brands fa-github'
   title = 'GitHub'
-  url = 'https://github.com/hongzhenghu'
+  url = 'https://github.com/hhztobby'
 
 [[params.socialIcons]]
   icon = 'fa-brands fa-linkedin'
@@ -100,7 +100,7 @@ summarylength = 10
 # Giscus comment system — uncomment and fill in after GitHub repo is set up
 # See https://giscus.app to generate repoID and categoryID.
 # [params.giscus]
-#   repo = 'hongzhenghu/hongzhenghu.github.io'
+#   repo = 'hhztobby/homepage'
 #   repoID = ''
 #   category = 'Announcements'
 #   categoryID = ''
